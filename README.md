@@ -59,5 +59,6 @@ The interface is responsive across desktop and mobile browsers and supports Arab
 
 ## Team & Supervision
 **Team Leader & Web Developer:** Doaa Mohamed Salah ([GitHub](https://github.com/doaamhmdxo-netizen) · [LinkedIn](https://linkedin.com/in/doaa-mohamed-091164375))
+Developed and maintained by Doaa Mohamed Salah
 
 **Supervised by:** Dr. Seham Mohsen and Mr. Ali Samy
